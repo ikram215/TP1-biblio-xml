@@ -11,13 +11,7 @@ Petit projet XML de gestion d'une bibliothèque : des étudiants et les livres q
 | `biblio1.xsl` | La feuille XSLT qui transforme le XML en page HTML |
 | `test1.html` | Le résultat HTML généré par la transformation |
 
-## Structure des données
+## Aperçu
 
-- `biblio` contient un ou plusieurs `etudiant` (attributs : `code`, `nom`, `prenom`, `age`)
-- chaque `etudiant` contient un ou plusieurs `livre` (attributs : `id`, `titre`, `dateEmprunt`, `rendu` = `oui` ou `non`)
+![Aperçu de la page HTML générée](images/apercu.png)
 
-La page HTML affiche chaque étudiant avec le tableau de ses livres **non rendus**.
-
-## Utilisation
-
-Appliquer la feuille `biblio1.xsl` à `biblio.xml` avec un processeur XSLT 2.0 (par exemple Saxon) pour obtenir la page HTML.
