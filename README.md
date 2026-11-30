@@ -1,17 +1,32 @@
-# biblio-xml
+# TP1- biblio-xml
 
-Petit projet XML de gestion d'une bibliothèque : des étudiants et les livres qu'ils ont empruntés.
 
-## Fichiers
+## Représentation graphique de l'arbre XML
 
-| Fichier | Rôle |
-|---|---|
-| `biblio.xml` | Les données : étudiants et livres empruntés |
-| `biblio.dtd` | La DTD qui définit la structure du fichier XML |
-| `biblio1.xsl` | La feuille XSLT qui transforme le XML en page HTML |
-| `test1.html` | Le résultat HTML généré par la transformation |
+```
+┌────────┐
+│ biblio │
+└───┬────┘
+    │        ┌──────────┐
+    └──(+)───┤ etudiant │
+             └────┬─────┘
+                  ├── @code
+                  ├── @nom
+                  ├── @prenom
+                  ├── @age
+                  │
+                  │        ┌───────┐
+                  └──(+)───┤ livre │
+                           └───┬───┘
+                               ├── @id
+                               ├── @titre
+                               ├── @dateEmprunt
+                               └── @rendu (oui | non)
+```
 
-## Aperçu
+`(+)` : l'élément peut apparaître une ou plusieurs fois.
+
+## Resultat
 
 ![Aperçu de la page HTML générée](images/apercu.png)
 
